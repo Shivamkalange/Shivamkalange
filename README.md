@@ -1,16 +1,93 @@
-## Hi there 👋
+<!-- <div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Visitors%20Count:&fontSize=19&fontColor=FFFFFF&fontAlign=91&fontAlignY=90&rotate=0&stroke=000000&strokeWidth=1&animation=twinkling&descSize=16&descAlign=50&descAlignY=90&textBg=false&color=gradient"  />
+</div> -->
 
-<!--
-**Shivamkalange/Shivamkalange** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Visitors%20Count:&fontSize=19&fontColor=FFFFFF&fontAlign=91&fontAlignY=90&rotate=0&stroke=000000&strokeWidth=1&animation=twinkling&descSize=16&descAlign=50&descAlignY=90&textBg=false&theme=cobalt"  />
+</div>
 
-Here are some ideas to get you started:
+###
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="right" src="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.5&align=top&pixelated=1&darkmode=auto"  />
+
+###
+
+<div align="left">
+
+  <a href="https://www.linkedin.com/in/shivam-kalange-880712222/" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" 
+      alt="LinkedIn"
+      height="32"
+    />
+  </a>
+
+  <a href="https://github.com/Shivamkalange" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" 
+      alt="GitHub"
+      height="32"
+    />
+  </a>
+
+  <a href="mailto:shivamkalange1@gmail.com" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" 
+      alt="Gmail"
+      height="32"
+    />
+  </a>
+
+  <a href="https://shivprofile.netlify.app/" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" 
+      alt="Portfolio"
+      height="32"
+    />
+  </a>
+
+</div>
+
+###
+
+<br clear="both">
+<br>
+
+<!-- <div align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb" height="100" alt="mongodb logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="100" alt="postgresql logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=aws" height="100" alt="amazonwebservices logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=gcp" height="100" alt="googlecloud logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=go" height="100" alt="go logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=docker" height="100" alt="docker logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=kafka" height="100" alt="apachekafka logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=redis" height="100" alt="redis logo"  />
+  <img width="18" />
+  <img src="https://skillicons.dev/icons?i=flutter" height="100" alt="flutter logo"  />
+</div> -->
+
+<div align="center">
+  <img
+    src="https://skillicons.dev/icons?i=java,postgres,aws,springboot,docker,kafka,git,ci/cd,claude&perline=9&theme=dark"
+    width="720"
+    alt="tech stack"
+  />
+</div>
+
+<br>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shivamkalange/Shivamkalange/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shivamkalange/Shivamkalange/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Shivamkalange/Shivamkalange/output/pacman-contribution-graph.svg">
+</picture>
+
+###
