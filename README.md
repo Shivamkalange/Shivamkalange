@@ -75,7 +75,7 @@
 
 <div align="center">
   <img
-    src="https://skillicons.dev/icons?i=java,postgres,aws,aws dynamodb,docker,kafka,git,ci/cd,claude&perline=9&theme=dark"
+    src="https://skillicons.dev/icons?i=java,postgres,aws,python,docker,kafka,git,ci/cd,claude&perline=9&theme=dark"
     width="720"
     alt="tech stack"
   />
