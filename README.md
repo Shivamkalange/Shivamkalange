@@ -8,7 +8,7 @@
 
 ###
 
-<img align="right" src="https://count.getloli.com/@:ajayykmr?theme=sketch-1&padding=4&offset=0&scale=0.5&align=top&pixelated=1&darkmode=auto"  />
+<img align="right" src="https://count.getloli.com/@:Shivamkalange?theme=sketch-1&padding=4&offset=0&scale=0.5&align=top&pixelated=1&darkmode=auto"  />
 
 ###
 
@@ -75,7 +75,7 @@
 
 <div align="center">
   <img
-    src="https://skillicons.dev/icons?i=java,postgres,aws,springboot,docker,kafka,git,ci/cd,claude&perline=9&theme=dark"
+    src="https://skillicons.dev/icons?i=java,postgres,aws,aws dynamodb,docker,kafka,git,ci/cd,claude&perline=9&theme=dark"
     width="720"
     alt="tech stack"
   />
